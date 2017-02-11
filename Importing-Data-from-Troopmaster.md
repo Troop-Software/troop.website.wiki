@@ -12,9 +12,19 @@ Export Filename must be Scout.txt
 
 
 ## Scout History
-In TroopMaster, goto Reports -> Scout/Unit General -> Individual Personal Data
+In TroopMaster, goto Reports -> Awards/Advancements -> Individual History 
 
 Select all scouts
+
+Save generated report as *.txt. Click the button "Save as Single File"
+
+
+
+## Scout Activity Attendance
+In TroopMaster, goto Reports -> Activities -> Individual Participation
+
+Select all scouts
+Select all event types
 
 Save generated report as *.txt. Click the button "Save as Single File"
 
