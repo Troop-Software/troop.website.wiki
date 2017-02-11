@@ -13,6 +13,8 @@ Export Filename must be Scout.txt
 
 ## Scout History
 In TroopMaster, goto Reports -> Scout/Unit General -> Individual Personal Data
+
 Select all scouts
+
 Save generated report as *.txt. Click the button "Save as Single File"
 
