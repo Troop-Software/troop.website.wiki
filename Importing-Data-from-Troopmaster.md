@@ -23,8 +23,7 @@ Save generated report as *.txt. Click the button "Save as Single File"
 ## Scout Activity Attendance
 In TroopMaster, goto Reports -> Activities -> Individual Participation
 
-Select all scouts
-Select all event types
+Select all scouts, Select all event types
 
 Save generated report as *.txt. Click the button "Save as Single File"
 
